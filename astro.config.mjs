@@ -24,8 +24,8 @@ export default defineConfig({
   integrations: [vue()],
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Space Mono",
+      provider: fontProviders.google(),
       cssVariable: "--font-spacemono",
       weights: [400],
       styles: ["normal"],
